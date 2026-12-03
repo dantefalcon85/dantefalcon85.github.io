@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tezcatl Itztli: Espejo interior — Dante Falcon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html" class="logo">DF</a>
+    <nav>
+      <a href="index.html#sobre-mi">Sobre mí</a>
+      <a href="index.html#obra">Obra</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="project-page">
+    <a class="back" href="index.html#obra">← Volver a la obra</a>
+
+    <article class="project">
+      <header class="project-head">
+        <h1>Tezcatl Itztli</h1>
+        <p class="subtitle">Espejo interior</p>
+        <p class="year">2026</p>
+      </header>
+
+      <svg class="vein" viewBox="0 0 624 22" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 11 C 60 11, 90 11, 130 11 S 176 3, 204 9 S 236 19, 262 12 S 300 4, 330 11 C 420 11, 520 11, 624 11"/>
+      </svg>
+
+      <div class="statement">
+        <p>Esta obra explora la introspección profunda y la confrontación con las emociones ocultas. Toma de la cosmovisión mesoamericana el espejo (<em>tezcatl</em>) de obsidiana (<em>itztli</em>), que no refleja la apariencia sino lo que hay en el interior.</p>
+        <p>La pieza se rompió y fue reparada con una veta dorada, a la manera del kintsugi. La grieta no se oculta: se vuelve parte de la obra. Es la huella de una herida profunda, que no cierra: nos abre a otra manera de ser enteros y nos enseña a sostener la luz desde la fractura.</p>
+      </div>
+
+      <footer class="ficha">
+        <p>Obsidiana pulida con reparación kintsugi, montadura de acero y latón, iluminación LED</p>
+        <p class="muted">Ø 60 cm × 4 cm</p>
+      </footer>
+    </article>
+
+    <section class="gallery" aria-label="Fotografías">
+      <a href="Images/web/tezcatl-1.jpg"><img src="Images/web/tezcatl-1.jpg" alt="El espejo colgado en un muro blanco, con un halo de luz cálida detrás" loading="lazy"></a>
+      <a href="Images/web/tezcatl-3.jpg"><img src="Images/web/tezcatl-3.jpg" alt="Vista de cerca: la veta dorada cruza la obsidiana, que refleja el paisaje" loading="lazy"></a>
+      <a href="Images/web/tezcatl-4.jpg"><img src="Images/web/tezcatl-4.jpg" alt="Vista lateral del espejo con las cuatro grapas de latón" loading="lazy"></a>
+      <a href="Images/web/tezcatl-2.jpg"><img src="Images/web/tezcatl-2.jpg" alt="El espejo en la habitación, junto a una planta y un mueble de madera tallada" loading="lazy"></a>
+    </section>
+
+    <nav class="next">
+      <a href="orden-y-deriva.html">Siguiente obra: <em>Orden y Deriva</em> →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Dante Falcon</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

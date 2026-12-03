@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dante Falcon — Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html" class="logo">DF</a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#obra">Obra</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Soy</p>
+      <h1>Dante Falcon.</h1>
+      <p class="tagline">Construyo objetos únicos que representan algo profundo.</p>
+      <svg class="vein" viewBox="0 0 624 22" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 11 C 60 11, 90 11, 130 11 S 176 3, 204 9 S 236 19, 262 12 S 300 4, 330 11 C 420 11, 520 11, 624 11"/>
+      </svg>
+      <a href="#contacto" class="btn">Escríbeme</a>
+    </section>
+
+    <section id="sobre-mi" class="section">
+      <h2>Sobre mí</h2>
+      <p>
+        Soy un creador curioso al que le gusta convertir ideas en objetos únicos y visualmente
+        interesantes. Me importan el diseño limpio, los detalles bien pensados y expresar algo
+        nuevo con cada proyecto.
+      </p>
+    </section>
+
+    <section id="obra" class="section">
+      <h2>Obra</h2>
+      <div class="grid">
+        <a class="card" href="tezcatl-itztli.html">
+          <img src="Images/web/tezcatl-1.jpg" alt="Espejo de obsidiana con veta dorada y grapas de latón, colgado en un muro blanco con un halo de luz cálida">
+          <div class="card-text">
+            <h3>Tezcatl Itztli</h3>
+            <p class="subtitle">Espejo interior</p>
+            <p class="year">2026</p>
+          </div>
+        </a>
+        <a class="card" href="orden-y-deriva.html">
+          <img src="Images/web/orden-2.jpg" alt="Retícula de acero negro con velas encendidas; la cera escurre en cascadas entre las varillas">
+          <div class="card-text">
+            <h3>Orden y Deriva</h3>
+            <p class="subtitle">Acero y cera</p>
+            <p class="year">2026</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact">
+      <h2>Contáctame</h2>
+      <p>¿Te interesa alguna de mis obras? Escríbeme.</p>
+      <a href="mailto:dantefalcon85@gmail.com" class="btn btn-large">Contáctame</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Dante Falcon</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

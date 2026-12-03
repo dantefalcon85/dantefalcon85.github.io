@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orden y Deriva — Dante Falcon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="index.html" class="logo">DF</a>
+    <nav>
+      <a href="index.html#sobre-mi">Sobre mí</a>
+      <a href="index.html#obra">Obra</a>
+      <a href="index.html#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="project-page">
+    <a class="back" href="index.html#obra">← Volver a la obra</a>
+
+    <article class="project">
+      <header class="project-head">
+        <h1>Orden y Deriva</h1>
+        <p class="year">2026</p>
+      </header>
+
+      <!-- Línea gráfica de la cartela: la retícula (línea recta con marcas regulares)
+           y gotas de cera de distintos largos en puntos irregulares (la deriva). -->
+      <svg class="grid-line" viewBox="0 0 624 40" preserveAspectRatio="none" aria-hidden="true">
+        <path class="rule" d="M0 8 H624 M0 4 V12 M52 4 V12 M104 4 V12 M156 4 V12 M208 4 V12 M260 4 V12 M312 4 V12 M364 4 V12 M416 4 V12 M468 4 V12 M520 4 V12 M572 4 V12 M624 4 V12"/>
+        <path class="drip" d="M71 8 V22 a3 3 0 0 0 6 0 V8 Z"/>
+        <path class="drip" d="M183 8 V14 a2.5 2.5 0 0 0 5 0 V8 Z"/>
+        <path class="drip" d="M229 8 V32 a3.5 3.5 0 0 0 7 0 V8 Z"/>
+        <path class="drip" d="M341 8 V18 a2.5 2.5 0 0 0 5 0 V8 Z"/>
+        <path class="drip" d="M447 8 V27 a3 3 0 0 0 6 0 V8 Z"/>
+        <path class="drip" d="M549 8 V13 a2 2 0 0 0 4 0 V8 Z"/>
+      </svg>
+
+      <div class="statement">
+        <p>Esta obra explora la tensión entre estructura e intuición, entre el orden y el libre albedrío. Las barras son el marco: fijo, preciso, inmutable. La cera, en cambio, avanza sin plan, guiada por el calor y el azar. De ese encuentro surgen cascadas que nunca se repiten. La belleza no está en el control ni en el caos, sino en lo que ocurre cuando uno le da forma al otro.</p>
+      </div>
+
+      <footer class="ficha">
+        <p>Acero y cera</p>
+        <p class="muted">32 × 48 × 16 cm</p>
+      </footer>
+    </article>
+
+    <section class="gallery" aria-label="Fotografías">
+      <a href="Images/web/orden-2.jpg"><img src="Images/web/orden-2.jpg" alt="La retícula de acero con velas encendidas en la parte superior; la cera escurre entre las varillas" loading="lazy"></a>
+      <a href="Images/web/orden-3.jpg"><img src="Images/web/orden-3.jpg" alt="La pieza de pie sobre una repisa, con más velas encendidas a un lado" loading="lazy"></a>
+      <a href="Images/web/orden-4.jpg"><img src="Images/web/orden-4.jpg" alt="Detalle de las velas derretidas sobre la retícula" loading="lazy"></a>
+      <a href="Images/web/orden-5.jpg"><img src="Images/web/orden-5.jpg" alt="Detalle de las cascadas de cera atrapadas entre las varillas" loading="lazy"></a>
+    </section>
+
+    <nav class="next">
+      <a href="tezcatl-itztli.html">Siguiente obra: <em>Tezcatl Itztli</em> →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Dante Falcon</p>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
